@@ -1,0 +1,5 @@
+[06-Nov-2025 05:07:08 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'Hostel_Block' in 'field list' in C:\xampp\htdocs\gatepass\Student\submit_leave.php:49
+Stack trace:
+#0 C:\xampp\htdocs\gatepass\Student\submit_leave.php(49): mysqli->prepare('SELECT Student_...')
+#1 {main}
+  thrown in C:\xampp\htdocs\gatepass\Student\submit_leave.php on line 49
